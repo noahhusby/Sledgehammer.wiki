@@ -25,3 +25,20 @@ Sub commands:
   - Sets the group for the server
 - `setname <name>`
   - Set the nickname of the server
+
+## Group
+Usage: `/sha group`
+
+Subcommands:
+- `info <id>`
+  - See information about the specified group
+- `list`
+  - List all groups
+- `create <id> [name]`
+  - Create a new group
+- `remove <id>`
+  - Remove a group
+- `sethead <id> <head texture>`
+  - Set the head texture of a group (using Base64 code from minecraft-heads.com)
+- `setname <id> <name>`
+  - Set the name of a group
