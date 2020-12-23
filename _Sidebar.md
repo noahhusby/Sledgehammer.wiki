@@ -5,6 +5,7 @@
   * [Proxy Installation](https://github.com/noahhusby/Sledgehammer/wiki/Installation#proxy-installation)
   * [Server Installation](https://github.com/noahhusby/Sledgehammer/wiki/Installation#server-installation)
 * [**MySQL Setup**](https://github.com/noahhusby/Sledgehammer/wiki/MySQL-Setup)
+* [**Border/Offline Database**](https://github.com/noahhusby/Sledgehammer/wiki/Border-Offline-Database)
 ### Commands
 * [**Permissions**](https://github.com/noahhusby/Sledgehammer/wiki/Permissions)
 * [**Commands**](https://github.com/noahhusby/Sledgehammer/wiki/Commands)
