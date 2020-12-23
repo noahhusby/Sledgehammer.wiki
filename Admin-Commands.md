@@ -42,3 +42,11 @@ Subcommands:
   - Set the head texture of a group (using Base64 code from minecraft-heads.com)
 - `setname <id> <name>`
   - Set the name of a group
+
+## Pcheck
+Usage `/sha pcheck [player]`
+Lists the sledgehammer permissions that you (or the specified player) has.
+
+## Testlocation
+Usage `/sha testlocation [zoom]`
+Returns what OSM sees online (and offline, if configured) at your current location. An OSM zoom level can be specified, though the default should be used in most cases.
