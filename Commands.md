@@ -41,3 +41,4 @@ Permissions:
 - `sledgehammer.warp.edit` - Allows user to edit warps using the warp GUI. (If permission is assigned globally, then the player can edit all warps on the network. If the permission is local, then players can only edit warps on that local server (or server group).
 - `sledgehammer.warp.set` - Allows access to `/warp set`.
 - `sledgehammer.warp.remove` - Allows access to `/warp remove`.
+- `sledgehammer.warp.admin` - Allows access to all warp functions.
