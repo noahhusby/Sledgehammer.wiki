@@ -12,7 +12,16 @@
   * [Tpllo](https://github.com/noahhusby/Sledgehammer/wiki/Commands#tpllo)
   * [Border](https://github.com/noahhusby/Sledgehammer/wiki/Commands#border)
   * [Warp](https://github.com/noahhusby/Sledgehammer/wiki/Commands#warp)
-* [**Admin Commands**](https://github.com/noahhusby/Sledgehammer/wiki/Commands)
+* [**Admin Commands**](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands)
+  * [Reload](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#reload)
+  * [Setup](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#setup)
+  * [Server](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#server)
+  * [Group](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#group)
+  * [Pcheck](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#pcheck)
+  * [Testlocation](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#testlocation)
+
+
+
 
 
 
