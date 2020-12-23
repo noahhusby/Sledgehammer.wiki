@@ -45,8 +45,10 @@ Subcommands:
 
 ## Pcheck
 Usage `/sha pcheck [player]`
+
 Lists the sledgehammer permissions that you (or the specified player) has.
 
 ## Testlocation
 Usage `/sha testlocation [zoom]`
+
 Returns what OSM sees online (and offline, if configured) at your current location. An OSM zoom level can be specified, though the default should be used in most cases.
