@@ -1,9 +1,4 @@
 All Sledgehammer Admin commands require the `sledgehammer.admin` permission **on the proxy**.
-## Reload
-Reloads the config and all data handlers. Sledgehammer is designed to be easily resettable without requiring the hard restart of a proxy.
-
-## Setup
-An automatic setup prompt designed to quickly get servers configured and operational.
 
 ## Server
 Usage: `/sha server <server name>`
@@ -21,32 +16,32 @@ Sub commands:
   - Set whether this server is used for building. This would be false on lobbies for example.
 - `setsledgehammer <true/false>`
   - Sets whether that bungeecord server is using sledgehammer. This is automatically set to true if the server you are configuring is running Sledgehammer and has been initialized (joined since startup). 
-- `setgroup [clear:<group id>]`
-  - Sets the group for the server
+- `settpllmode <normal/passthrough>`
+  - Sets the tpll mode for the server. Normal is the default tpll operation for sledgehammer. Passthrough passes the tpll command down to be handled by the server
 - `setname <name>`
   - Set the nickname of the server
+- `setoffset <x:z> <offset>`
+  - Sets an x/z offset for the server
+
+## Reload
+Reloads the config and all data handlers. Sledgehammer is designed to be easily resettable without requiring the hard restart of a proxy.
+
+## Setup
+An automatic setup prompt designed to quickly get servers configured and operational.
 
 ## Group
-Usage: `/sha group`
+Usage: `/sha storage`
 
 Subcommands:
-- `info <id>`
-  - See information about the specified group
-- `list`
-  - List all groups
-- `create <id> [name]`
-  - Create a new group
-- `remove <id>`
-  - Remove a group
-- `sethead <id> <head texture>`
-  - Set the head texture of a group (using Base64 code from minecraft-heads.com)
-- `setname <id> <name>`
-  - Set the name of a group
+- `load`
+  - Loads all data from the configured database
+- `save`
+  - Saves all data to the configured database
+- `migrate`
+  - Migrates all data from the local database to the remote database
 
-## Pcheck
-Usage `/sha pcheck [player]`
-
-Lists the sledgehammer permissions that you (or the specified player) has.
+## Version
+Lists the sledgehammer version of the proxy, and provides a detailed version breakdown of all servers.
 
 ## Testlocation
 Usage `/sha testlocation [zoom]`
