@@ -2,7 +2,7 @@
 * [Home](https://github.com/noahhusby/Sledgehammer/wiki)
 ### Setup
 * [**Installation**](https://github.com/noahhusby/Sledgehammer/wiki/Installation)
-* [**MySQL Setup**](https://github.com/noahhusby/Sledgehammer/wiki/MySQL-Setup)
+* [**Database Setup**](https://github.com/noahhusby/Sledgehammer/wiki/Database-Setup)
 * [**Border/Offline Database**](https://github.com/noahhusby/Sledgehammer/wiki/Border-Offline-Database)
 ### Commands
 * [**Permissions**](https://github.com/noahhusby/Sledgehammer/wiki/Permissions)
