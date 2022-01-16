@@ -15,8 +15,8 @@
   * [Reload](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#reload)
   * [Setup](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#setup)
   * [Server](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#server)
-  * [Group](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#group)
-  * [Pcheck](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#pcheck)
+  * [Storage](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#storage)
+  * [Version](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#version)
   * [Testlocation](https://github.com/noahhusby/Sledgehammer/wiki/Admin-Commands#testlocation)
 
 
