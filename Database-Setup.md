@@ -10,26 +10,26 @@ Note: Only MongoDB supports a multi-proxy installation. Expect syncing issues / 
 ##########################################################################################################
 
 database = {
-	# Which database should be used?
-	# "MONGO" for MongoDB (Required for multi-proxy installations)
-	# "SQL" for SQL
-	# "LOCAL" for local storage only
-	type = "LOCAL"
+        # Which database should be used?
+        # "MONGO" for MongoDB (Required for multi-proxy installations)
+        # "SQL" for SQL
+        # "LOCAL" for local storage only
+        type = "LOCAL"
 
-	# The username for the database.
-	user = ""
+        # The username for the database.
+        user = ""
 
-	# The password for the database.
-	password = ""
+        # The password for the database.
+        password = ""
 
-	# The name of the database.
-	database = ""
+        # The name of the database.
+        database = ""
 
-	# The host IP for the database.
-	host = ""
+        # The host IP for the database.
+        host = ""
 
-	# The port for the database.
-	port = 3306
+        # The port for the database.
+        port = 3306
 
 }
 ```
