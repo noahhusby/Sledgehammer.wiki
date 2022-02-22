@@ -29,7 +29,7 @@ Reloads the config and all data handlers. Sledgehammer is designed to be easily 
 ## Setup
 An automatic setup prompt designed to quickly get servers configured and operational.
 
-## Group
+## Storage
 Usage: `/sha storage`
 
 Subcommands:
